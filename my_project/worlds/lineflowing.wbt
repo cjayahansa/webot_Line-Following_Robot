@@ -1,0 +1,67 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.7097273512639953 0.46539459441874736 0.5288619464034096 2.473964184036455
+  position -0.015542617173835663 0.23537813575433353 0.7520535286428882
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0 -0.07 0
+  floorAppearance NULL
+}
+E-puck {
+  hidden position_0_0 319.97088242992334
+  hidden position_0_1 414.6881208156178
+  hidden rotation_1 0 1 0 5.811617070944012
+  hidden rotation_2 0 1 0 3.3899650651563045
+  translation 0.16828 0.175598 -3.16864e-05
+  rotation 0.0006341298687679907 -0.0001085149775430251 0.9999997930518831 -0.8625753071795863
+  controller "my_controller"
+  groundSensorsSlot [
+    DistanceSensor {
+      translation 3.59606e-08 0.02 0.00999999
+      rotation 0 -1 0 -1.3089953071795861
+      name "left_ir"
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 3.3671e-08 -0.02 0.01
+      rotation 0 -1 0 -1.3090053071795866
+      name "right_ir"
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation -1.01962e-08 -4.97779e-16 0.01
+      rotation -9.58984e-09 1 1.24978e-08 1.309
+      name "centor_ir"
+      type "infra-red"
+    }
+  ]
+}
+Transform {
+  translation 0.5 -0.2 -0.0018
+  scale 0.014 0.011 0.019
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        metalness 0
+      }
+      geometry Mesh {
+        url [
+          "../../../Downloads/Brave Bruticus-Krunk.stl"
+        ]
+      }
+    }
+  ]
+}
